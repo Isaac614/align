@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Align scheduling room wireframe</title>
+  <desc id="desc">A desktop wireframe showing a scheduling grid, participant list, recommendations, and a confirmation action.</desc>
+  <style>
+    .bg { fill: #0f172a; }
+    .panel { fill: #111827; stroke: #334155; stroke-width: 2; }
+    .soft { fill: #1e293b; stroke: #475569; stroke-width: 1.5; }
+    .line { stroke: #334155; stroke-width: 1.5; }
+    .ink { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .muted { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .label { fill: #e2e8f0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 600; }
+    .small { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 14px; }
+    .title { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 28px; font-weight: 750; }
+    .section { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 20px; font-weight: 700; }
+    .cell0 { fill: #172033; stroke: #334155; stroke-width: 1; }
+    .cell1 { fill: #1e40af; stroke: #2563eb; stroke-width: 1; }
+    .cell2 { fill: #2563eb; stroke: #3b82f6; stroke-width: 1; }
+    .cell3 { fill: #2563eb; stroke: #1d4ed8; stroke-width: 1; }
+    .white { fill: #ffffff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 700; text-anchor: middle; }
+    .button { fill: #2563eb; }
+    .buttonText { fill: #ffffff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 700; text-anchor: middle; }
+  </style>
+
+  <rect class="bg" width="1440" height="960"/>
+
+  <!-- Header -->
+  <rect class="panel" x="48" y="40" width="1344" height="104" rx="14"/>
+  <text class="title" x="80" y="86">Align</text>
+  <text class="muted" x="80" y="116" font-size="15">CS 350 Midterm Review · 90-minute session · 4 participants</text>
+  <rect class="soft" x="1182" y="73" width="174" height="42" rx="8"/>
+  <text class="label" x="1269" y="99" text-anchor="middle">Room code: CS350</text>
+
+  <!-- Identity / instruction row -->
+  <rect class="panel" x="48" y="168" width="1344" height="92" rx="14"/>
+  <text class="label" x="80" y="207">Your name</text>
+  <rect class="soft" x="185" y="183" width="250" height="42" rx="7"/>
+  <text class="muted" x="204" y="209">Isaac</text>
+  <rect x="465" y="183" width="100" height="42" rx="21" fill="#14532d" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="515" y="209" text-anchor="middle" fill="#bbf7d0" font-family="Inter, sans-serif" font-size="14" font-weight="700">HOST</text>
+  <text class="small" x="80" y="240">Click a cell to mark when you are available. The colors show how many people can attend.</text>
+
+  <!-- Timetable -->
+  <rect class="panel" x="48" y="284" width="930" height="390" rx="14"/>
+  <text class="section" x="80" y="323">Group availability</text>
+  <text class="small" x="80" y="348">Live updates appear here as participants make changes.</text>
+
+  <g class="label" text-anchor="middle">
+    <text x="230" y="382">Monday</text>
+    <text x="365" y="382">Tuesday</text>
+    <text x="500" y="382">Wednesday</text>
+    <text x="635" y="382">Thursday</text>
+    <text x="770" y="382">Friday</text>
+  </g>
+  <g class="small" text-anchor="end">
+    <text x="130" y="423">8:00</text>
+    <text x="130" y="471">8:30</text>
+    <text x="130" y="519">9:00</text>
+    <text x="130" y="567">9:30</text>
+    <text x="130" y="615">10:00</text>
+  </g>
+  <g>
+    <line class="line" x1="150" y1="358" x2="925" y2="358"/>
+    <line class="line" x1="150" y1="406" x2="925" y2="406"/>
+    <line class="line" x1="150" y1="454" x2="925" y2="454"/>
+    <line class="line" x1="150" y1="502" x2="925" y2="502"/>
+    <line class="line" x1="150" y1="550" x2="925" y2="550"/>
+    <line class="line" x1="150" y1="598" x2="925" y2="598"/>
+    <line class="line" x1="150" y1="646" x2="925" y2="646"/>
+    <line class="line" x1="150" y1="358" x2="150" y2="646"/>
+    <line class="line" x1="305" y1="358" x2="305" y2="646"/>
+    <line class="line" x1="440" y1="358" x2="440" y2="646"/>
+    <line class="line" x1="575" y1="358" x2="575" y2="646"/>
+    <line class="line" x1="710" y1="358" x2="710" y2="646"/>
+    <line class="line" x1="845" y1="358" x2="845" y2="646"/>
+    <line class="line" x1="925" y1="358" x2="925" y2="646"/>
+  </g>
+  <g>
+    <rect class="cell1" x="170" y="414" width="115" height="32" rx="5"/><text class="label" x="227" y="436" text-anchor="middle">1</text>
+    <rect class="cell2" x="170" y="462" width="115" height="32" rx="5"/><text class="white" x="227" y="484">2</text>
+    <rect class="cell3" x="170" y="510" width="115" height="32" rx="5"/><text class="white" x="227" y="532">4</text>
+    <rect class="cell2" x="170" y="558" width="115" height="32" rx="5"/><text class="white" x="227" y="580">3</text>
+    <rect class="cell1" x="170" y="606" width="115" height="32" rx="5"/><text class="label" x="227" y="628" text-anchor="middle">1</text>
+    <rect class="cell0" x="325" y="414" width="95" height="32" rx="5"/><rect class="cell1" x="325" y="462" width="95" height="32" rx="5"/><text class="label" x="372" y="484" text-anchor="middle">1</text>
+    <rect class="cell1" x="325" y="510" width="95" height="32" rx="5"/><text class="label" x="372" y="532" text-anchor="middle">1</text>
+    <rect class="cell1" x="325" y="558" width="95" height="32" rx="5"/><text class="label" x="372" y="580" text-anchor="middle">1</text>
+    <rect class="cell0" x="325" y="606" width="95" height="32" rx="5"/>
+    <rect class="cell2" x="460" y="414" width="95" height="32" rx="5"/><text class="white" x="507" y="436">2</text>
+    <rect class="cell2" x="460" y="462" width="95" height="32" rx="5"/><text class="white" x="507" y="484">2</text>
+    <rect class="cell3" x="460" y="510" width="95" height="32" rx="5"/><text class="white" x="507" y="532">4</text>
+    <rect class="cell3" x="460" y="558" width="95" height="32" rx="5"/><text class="white" x="507" y="580">4</text>
+    <rect class="cell0" x="460" y="606" width="95" height="32" rx="5"/>
+    <rect class="cell0" x="595" y="414" width="95" height="32" rx="5"/><rect class="cell1" x="595" y="462" width="95" height="32" rx="5"/><text class="label" x="642" y="484" text-anchor="middle">1</text>
+    <rect class="cell1" x="595" y="510" width="95" height="32" rx="5"/><text class="label" x="642" y="532" text-anchor="middle">1</text>
+    <rect class="cell1" x="595" y="558" width="95" height="32" rx="5"/><text class="label" x="642" y="580" text-anchor="middle">1</text>
+    <rect class="cell0" x="595" y="606" width="95" height="32" rx="5"/>
+    <rect class="cell1" x="730" y="414" width="95" height="32" rx="5"/><text class="label" x="777" y="436" text-anchor="middle">1</text>
+    <rect class="cell0" x="730" y="462" width="95" height="32" rx="5"/><rect class="cell0" x="730" y="510" width="95" height="32" rx="5"/><rect class="cell1" x="730" y="558" width="95" height="32" rx="5"/><text class="label" x="777" y="580" text-anchor="middle">1</text>
+    <rect class="cell0" x="730" y="606" width="95" height="32" rx="5"/>
+  </g>
+
+  <g class="small">
+    <rect class="cell0" x="170" y="652" width="16" height="16" rx="3"/><text x="192" y="665">Nobody</text>
+    <rect class="cell1" x="270" y="652" width="16" height="16" rx="3"/><text x="292" y="665">1</text>
+    <rect class="cell2" x="315" y="652" width="16" height="16" rx="3"/><text x="337" y="665">2–3</text>
+    <rect class="cell3" x="385" y="652" width="16" height="16" rx="3"/><text x="407" y="665">Everyone</text>
+  </g>
+
+  <!-- Recommendations -->
+  <rect class="panel" x="1002" y="284" width="390" height="390" rx="14"/>
+  <text class="section" x="1034" y="323">Recommended times</text>
+  <text class="small" x="1034" y="348">Ranked by available participants</text>
+  <rect class="soft" x="1034" y="373" width="326" height="68" rx="8"/>
+  <text class="label" x="1054" y="401">1. Wed 9:00–10:30</text>
+  <text class="small" x="1054" y="424">4 of 4 participants available</text>
+  <rect class="soft" x="1034" y="455" width="326" height="68" rx="8"/>
+  <text class="label" x="1054" y="483">2. Mon 9:00–10:30</text>
+  <text class="small" x="1054" y="506">3 of 4 participants available</text>
+  <rect class="soft" x="1034" y="537" width="326" height="68" rx="8"/>
+  <text class="label" x="1054" y="565">3. Thu 9:00–10:30</text>
+  <text class="small" x="1054" y="588">3 of 4 participants available</text>
+  <rect class="button" x="1034" y="624" width="326" height="38" rx="7"/>
+  <text class="buttonText" x="1197" y="649">Confirm selected time</text>
+
+  <!-- Bottom panels -->
+  <rect class="panel" x="48" y="704" width="646" height="194" rx="14"/>
+  <text class="section" x="80" y="744">Participants</text>
+  <circle cx="88" cy="777" r="7" fill="#2563eb"/><text class="label" x="108" y="783">Isaac</text><text class="small" x="180" y="783">you · host</text>
+  <circle cx="88" cy="815" r="7" fill="#16a34a"/><text class="label" x="108" y="821">Maya</text>
+  <circle cx="88" cy="853" r="7" fill="#f59e0b"/><text class="label" x="108" y="859">Jordan</text>
+  <circle cx="320" cy="777" r="7" fill="#9333ea"/><text class="label" x="340" y="783">Sam</text>
+  <text class="small" x="80" y="883">Updates are shared with everyone in this room.</text>
+
+  <rect class="panel" x="718" y="704" width="674" height="194" rx="14"/>
+  <text class="section" x="750" y="744">Design intent</text>
+  <text class="small" x="750" y="778">The grid is for exploring availability;</text>
+  <text class="small" x="750" y="802">the recommendation panel is for making a decision.</text>
+  <text class="small" x="750" y="842">After confirmation, this area becomes a read-only</text>
+  <text class="small" x="750" y="866">summary of the selected meeting time.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Align confirmed session wireframe</title>
+  <desc id="desc">A read-only confirmation view showing the finalized meeting time, participants, and room status.</desc>
+  <style>
+    .bg { fill: #0f172a; }
+    .panel { fill: #111827; stroke: #334155; stroke-width: 2; }
+    .soft { fill: #1e293b; stroke: #475569; stroke-width: 1.5; }
+    .success { fill: #14532d; stroke: #22c55e; stroke-width: 1.5; }
+    .ink { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .muted { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .label { fill: #e2e8f0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 600; }
+    .small { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 14px; }
+    .title { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 28px; font-weight: 750; }
+    .hero { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 34px; font-weight: 750; }
+    .section { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 20px; font-weight: 700; }
+    .button { fill: #2563eb; }
+    .buttonText { fill: #ffffff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 700; text-anchor: middle; }
+  </style>
+
+  <rect class="bg" width="1440" height="960"/>
+
+  <rect class="panel" x="48" y="40" width="1344" height="104" rx="14"/>
+  <text class="title" x="80" y="86">Align / CS 350 Midterm Review</text>
+  <text class="muted" x="80" y="116" font-size="15">90-minute session · Room code: CS350 · 4 participants</text>
+  <rect class="success" x="1180" y="73" width="176" height="42" rx="21"/>
+  <text x="1268" y="99" text-anchor="middle" fill="#bbf7d0" font-family="Inter, sans-serif" font-size="14" font-weight="700">CONFIRMED</text>
+
+  <rect class="panel" x="240" y="194" width="960" height="430" rx="18"/>
+  <text class="hero" x="720" y="272" text-anchor="middle">Your session is confirmed</text>
+  <text class="muted" x="720" y="309" text-anchor="middle" font-size="16">Everyone can see the finalized meeting details below.</text>
+
+  <rect class="success" x="340" y="360" width="760" height="126" rx="12"/>
+  <text class="small" x="720" y="395" text-anchor="middle" fill="#bbf7d0">MEETING TIME</text>
+  <text class="hero" x="720" y="440" text-anchor="middle" font-size="30">Wednesday, October 28 · 9:00–10:30 AM</text>
+  <text class="small" x="720" y="468" text-anchor="middle" fill="#bbf7d0">4 participants available</text>
+
+  <text class="section" x="340" y="548">What happens now?</text>
+  <text class="small" x="340" y="580">The room is read-only. Availability cannot be changed after confirmation.</text>
+
+  <rect class="panel" x="240" y="666" width="580" height="190" rx="14"/>
+  <text class="section" x="272" y="706">Participants</text>
+  <circle cx="280" cy="742" r="7" fill="#2563eb"/><text class="label" x="300" y="748">Isaac</text><text class="small" x="370" y="748">you · host</text>
+  <circle cx="280" cy="780" r="7" fill="#16a34a"/><text class="label" x="300" y="786">Maya</text>
+  <circle cx="520" cy="742" r="7" fill="#f59e0b"/><text class="label" x="540" y="748">Jordan</text>
+  <circle cx="520" cy="780" r="7" fill="#9333ea"/><text class="label" x="540" y="786">Sam</text>
+
+  <rect class="panel" x="852" y="666" width="348" height="190" rx="14"/>
+  <text class="section" x="884" y="706">Room status</text>
+  <text class="small" x="884" y="744">Confirmed by Isaac</text>
+  <text class="small" x="884" y="774">Room code: CS350</text>
+  <rect class="soft" x="884" y="798" width="250" height="38" rx="7"/>
+  <text class="label" x="1009" y="823" text-anchor="middle">Back to home</text>
+</svg>

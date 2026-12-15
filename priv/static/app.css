@@ -1,0 +1,9 @@
+:root { font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
+body { margin: 0; } main { max-width: 980px; margin: 3rem auto; padding: 0 1rem; }
+.landing { max-width: 640px; } .card, .confirmed { background: white; border: 1px solid #dce2ee; border-radius: 12px; padding: 1.25rem; margin: 1rem 0; }
+form { display: grid; gap: 1rem; } label { display: grid; gap: .35rem; font-weight: 650; }
+input { padding: .65rem; border: 1px solid #b8c1d4; border-radius: 6px; font: inherit; } button { cursor: pointer; border: 0; border-radius: 6px; padding: .65rem .9rem; background: #3457d5; color: white; font-weight: 700; }
+.error { color: #a32323; background: #feecec; padding: .75rem; border-radius: 6px; } header { display: flex; justify-content: space-between; gap: 1rem; align-items: start; border-bottom: 1px solid #dce2ee; padding-bottom: 1rem; }
+.calendar { display: grid; grid-template-columns: 5.5rem repeat(5, minmax(7rem, 1fr)); gap: 4px; overflow-x: auto; padding-bottom: .5rem; } .calendar-corner, .day-header, .time-label { padding: .65rem .45rem; font-size: .8rem; color: #5f6b82; } .day-header { display: grid; gap: .15rem; text-align: center; background: #e9edf6; border-radius: 6px; } .day-header strong { color: #172033; } .day-header span { font-size: .75rem; } .time-label { align-self: center; text-align: right; white-space: nowrap; } .slot { min-height: 3.5rem; background: white; color: #172033; border: 1px solid #dce2ee; } .slot span { font-size: .72rem; opacity: .75; } .slot.selected { background: #3457d5; color: white; } .slot.selected span { opacity: 1; }
+.recommendation { display: flex; gap: 1rem; align-items: center; background: white; border: 1px solid #dce2ee; border-radius: 8px; padding: .75rem; margin: .5rem 0; } .recommendation span:first-child { flex: 1; }
+.confirmed { border-left: 5px solid #2d9c68; } .confirmed span { color: #2d9c68; font-weight: 800; }

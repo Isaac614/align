@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Align landing page wireframe</title>
+  <desc id="desc">A landing page where a participant enters their display name and creates or joins a room with a short code.</desc>
+  <style>
+    .bg { fill: #0f172a; }
+    .panel { fill: #111827; stroke: #334155; stroke-width: 2; }
+    .soft { fill: #1e293b; stroke: #475569; stroke-width: 1.5; }
+    .ink { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .muted { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .label { fill: #e2e8f0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 600; }
+    .small { fill: #94a3b8; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 14px; }
+    .title { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 32px; font-weight: 750; }
+    .section { fill: #f8fafc; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 22px; font-weight: 700; }
+    .button { fill: #2563eb; }
+    .buttonText { fill: #ffffff; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 700; text-anchor: middle; }
+  </style>
+
+  <rect class="bg" width="1440" height="960"/>
+
+  <rect class="panel" x="48" y="40" width="1344" height="104" rx="14"/>
+  <text class="title" x="80" y="88">Align</text>
+  <text class="muted" x="80" y="118" font-size="15">Find a time that works for everyone.</text>
+
+  <rect class="panel" x="380" y="190" width="680" height="580" rx="18"/>
+  <text class="title" x="720" y="264" text-anchor="middle">Plan together</text>
+  <text class="muted" x="720" y="298" text-anchor="middle" font-size="16">Create a room or join one with a short code.</text>
+
+  <text class="label" x="460" y="370">Your display name</text>
+  <rect class="soft" x="460" y="390" width="520" height="48" rx="7"/>
+  <text class="muted" x="480" y="421">Maya</text>
+
+  <rect class="button" x="460" y="474" width="520" height="48" rx="7"/>
+  <text class="buttonText" x="720" y="505">Start a new room</text>
+  <text class="small" x="720" y="548" text-anchor="middle">You will become the host.</text>
+
+  <line x1="460" y1="590" x2="980" y2="590" stroke="#334155" stroke-width="1.5"/>
+  <rect x="686" y="574" width="68" height="32" fill="#111827"/>
+  <text class="small" x="720" y="596" text-anchor="middle">or</text>
+
+  <text class="label" x="460" y="644">Join an existing room</text>
+  <rect class="soft" x="460" y="660" width="330" height="48" rx="7"/>
+  <text class="muted" x="480" y="691">Room code</text>
+  <rect class="button" x="810" y="660" width="170" height="48" rx="7"/>
+  <text class="buttonText" x="895" y="691">Join room</text>
+
+  <text class="small" x="720" y="838" text-anchor="middle">Room codes are short and easy to share aloud.</text>
+  <text class="small" x="720" y="864" text-anchor="middle">A room URL can still be used as a shortcut.</text>
+</svg>

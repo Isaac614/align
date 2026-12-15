@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Align application architecture diagram</title>
+  <desc id="desc">A dark-themed architecture diagram showing browsers, LiveView, room-code lookup, supervision, one session server per room, session state, recommendations, and PubSub updates.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#93c5fd"/>
+    </marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#86efac"/>
+    </marker>
+    <style>
+      .bg { fill: #0f172a; }
+      .panel { fill: #111827; stroke: #334155; stroke-width: 2; }
+      .panel-blue { fill: #172554; stroke: #3b82f6; stroke-width: 2; }
+      .panel-green { fill: #052e16; stroke: #22c55e; stroke-width: 2; }
+      .panel-purple { fill: #2e1065; stroke: #a855f7; stroke-width: 2; }
+      .panel-amber { fill: #451a03; stroke: #f59e0b; stroke-width: 2; }
+      .title { fill: #f8fafc; font: 750 32px Inter, ui-sans-serif, system-ui, sans-serif; }
+      .heading { fill: #f8fafc; font: 700 20px Inter, ui-sans-serif, system-ui, sans-serif; }
+      .label { fill: #e2e8f0; font: 600 16px Inter, ui-sans-serif, system-ui, sans-serif; }
+      .body { fill: #cbd5e1; font: 14px Inter, ui-sans-serif, system-ui, sans-serif; }
+      .small { fill: #94a3b8; font: 13px Inter, ui-sans-serif, system-ui, sans-serif; }
+      .code { fill: #bfdbfe; font: 600 14px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .arrow { fill: none; stroke: #93c5fd; stroke-width: 2.5; marker-end: url(#arrow); }
+      .green-arrow { fill: none; stroke: #86efac; stroke-width: 2.5; marker-end: url(#green-arrow); }
+      .dashed { stroke-dasharray: 8 7; }
+      .divider { stroke: #334155; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1600" height="1100"/>
+  <text class="title" x="80" y="76">Align application architecture</text>
+  <text class="body" x="80" y="108">A room code finds one room process; that process owns the authoritative session state.</text>
+
+  <!-- Browser layer -->
+  <rect class="panel-blue" x="80" y="170" width="300" height="220" rx="16"/>
+  <text class="heading" x="110" y="212">Browser</text>
+  <text class="body" x="110" y="248">Landing page or room page</text>
+  <text class="body" x="110" y="278">• enter display name</text>
+  <text class="body" x="110" y="304">• enter room code</text>
+  <text class="body" x="110" y="330">• click availability slots</text>
+  <text class="body" x="110" y="356">• confirm a recommendation</text>
+
+  <!-- LiveView -->
+  <rect class="panel-blue" x="470" y="170" width="300" height="220" rx="16"/>
+  <text class="heading" x="500" y="212">Phoenix LiveView</text>
+  <text class="body" x="500" y="248">LandingLive / SessionLive</text>
+  <text class="body" x="500" y="278">• handles browser events</text>
+  <text class="body" x="500" y="304">• renders assigns and HTML</text>
+  <text class="body" x="500" y="330">• calls the room server</text>
+  <text class="body" x="500" y="356">• receives room updates</text>
+
+  <!-- Registry -->
+  <rect class="panel-amber" x="860" y="170" width="300" height="220" rx="16"/>
+  <text class="heading" x="890" y="212">SessionRegistry</text>
+  <text class="body" x="890" y="248">Maps user-facing codes</text>
+  <text class="body" x="890" y="278">to running processes.</text>
+  <text class="code" x="890" y="326">"CS350" → #PID&lt;0.245.0&gt;</text>
+  <text class="small" x="890" y="358">It does not store participants.</text>
+
+  <!-- Supervisor -->
+  <rect class="panel-purple" x="1250" y="170" width="270" height="220" rx="16"/>
+  <text class="heading" x="1280" y="212">DynamicSupervisor</text>
+  <text class="body" x="1280" y="248">Starts and monitors</text>
+  <text class="body" x="1280" y="278">one room process per room.</text>
+  <text class="body" x="1280" y="326">A crashed room does not</text>
+  <text class="body" x="1280" y="352">bring down other rooms.</text>
+
+  <!-- arrows top -->
+  <path class="arrow" d="M 380 280 L 470 280"/>
+  <text class="small" x="395" y="264">events</text>
+  <path class="arrow" d="M 770 280 L 860 280"/>
+  <text class="small" x="786" y="264">room code</text>
+  <path class="arrow" d="M 1160 280 L 1250 280"/>
+  <text class="small" x="1178" y="264">start / find</text>
+
+  <!-- Room process boundary -->
+  <rect x="80" y="485" width="1440" height="470" rx="22" fill="#0b1220" stroke="#475569" stroke-width="2" stroke-dasharray="10 8"/>
+  <text class="heading" x="115" y="530">One running room: CS350</text>
+  <text class="small" x="115" y="556">The supervisor may run many copies of this same process structure.</text>
+
+  <!-- Server -->
+  <rect class="panel-green" x="130" y="610" width="390" height="260" rx="16"/>
+  <text class="heading" x="165" y="652">SessionServer process</text>
+  <text class="body" x="165" y="690">Receives commands:</text>
+  <text class="body" x="165" y="718">• join participant</text>
+  <text class="body" x="165" y="744">• toggle availability</text>
+  <text class="body" x="165" y="770">• get current session</text>
+  <text class="body" x="165" y="796">• confirm meeting window</text>
+  <text class="small" x="165" y="838">Validates every state change.</text>
+
+  <!-- Session state -->
+  <rect class="panel" x="625" y="610" width="390" height="260" rx="16"/>
+  <text class="heading" x="660" y="652">Session state</text>
+  <text class="code" x="660" y="694">%Align.Session{</text>
+  <text class="code" x="685" y="722">room_code: "CS350",</text>
+  <text class="code" x="685" y="750">participants: %{...},</text>
+  <text class="code" x="685" y="778">status: :scheduling,</text>
+  <text class="code" x="685" y="806">confirmed_window: nil</text>
+  <text class="code" x="660" y="834">}</text>
+
+  <!-- Recommendations -->
+  <rect class="panel-amber" x="1120" y="610" width="340" height="260" rx="16"/>
+  <text class="heading" x="1155" y="652">Recommendations</text>
+  <text class="body" x="1155" y="690">Pure functions:</text>
+  <text class="body" x="1155" y="720">• inspect availability</text>
+  <text class="body" x="1155" y="746">• build valid windows</text>
+  <text class="body" x="1155" y="772">• score and rank them</text>
+  <text class="body" x="1155" y="812">No process or web concerns.</text>
+
+  <!-- internal arrows -->
+  <path class="green-arrow" d="M 520 740 L 625 740"/>
+  <text class="small" x="535" y="724">updates</text>
+  <path class="green-arrow" d="M 1015 740 L 1120 740"/>
+  <text class="small" x="1028" y="724">calculate</text>
+  <path class="green-arrow dashed" d="M 1120 830 L 1015 830"/>
+  <text class="small" x="1032" y="856">ranked options</text>
+
+  <!-- PubSub -->
+  <rect class="panel-purple" x="470" y="1000" width="660" height="64" rx="14"/>
+  <text class="heading" x="800" y="1040" text-anchor="middle">Phoenix PubSub: broadcasts room changes to every connected LiveView</text>
+  <path class="green-arrow dashed" d="M 325 870 L 520 1000"/>
+  <path class="green-arrow dashed" d="M 770 870 L 800 1000"/>
+  <path class="green-arrow dashed" d="M 1290 870 L 1080 1000"/>
+</svg>

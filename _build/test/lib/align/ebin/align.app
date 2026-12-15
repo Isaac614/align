@@ -1,0 +1,1 @@
+{application,align,[{modules,['Elixir.Align.Application','Elixir.Align.Participant','Elixir.Align.Scheduling.Recommendations','Elixir.Align.Session','Elixir.Align.SessionServer','Elixir.AlignWeb.SessionLive']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"align"},{registered,[]},{vsn,"0.1.0"},{mod,{'Elixir.Align.Application',[]}}]}.
